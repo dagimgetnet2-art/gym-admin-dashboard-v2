@@ -50,6 +50,7 @@ api.patch(`/api/admin/staff/${id}`, body),
 staffResetPassword: (id) =>
 api.post(`/api/admin/staff/${id}/reset-password`),
 
+
 // Payout requests
 payouts: (status) =>
 api.get('/api/admin/payouts', clean({ status })),
