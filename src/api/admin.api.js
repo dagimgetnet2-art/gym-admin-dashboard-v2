@@ -47,7 +47,6 @@ api.post('/api/admin/staff', body),
 staffUpdate: (id, body) =>
 api.patch(`/api/admin/staff/${id}`, body),
 
-
 staffResetPassword: (id) =>
 api.post(`/api/admin/staff/${id}/reset-password`),
 
