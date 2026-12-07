@@ -54,7 +54,6 @@ api.post(`/api/admin/staff/${id}/reset-password`),
 payouts: (status) =>
 api.get('/api/admin/payouts', clean({ status })),
 
-
 markPaid: (id, body) =>
 api.post(`/api/admin/payouts/${id}/mark-paid`, body),
 
