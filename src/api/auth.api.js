@@ -3,7 +3,6 @@ import { api } from './client';
 const open = { skipAuthRedirect: true, skipAuth: true }; // a wrong password must not look like an expired session
 
 
-
 export const authApi = {
   // V1 envelope: { success, user, token }
   memberLogin: (body) => api.post('/api/auth/login', body, open),
